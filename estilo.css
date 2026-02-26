@@ -1,0 +1,57 @@
+img{
+    height: 30px;
+    width: 50px;
+
+}
+nav{
+    display: flex;
+    /* justify-content: center; deixa o conteudo centralizado */
+    justify-content: space-between;
+
+}
+ul{
+    display: flex;
+    /* gap é um comando para dar um espaçamento igual para todas ax tagas filhas */
+    gap: 20px;
+    list-style-type: none;
+
+}
+li{
+    color:rgb(0, 36, 67);
+    cursor: pointer;
+
+}
+body{
+    background-color: khaki;
+
+}
+.imgNova{
+    width: 500px;
+    height: 500px;
+
+}
+.conteiner{
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    
+}
+h1{
+    color: darkblue;
+    font-size: 75px;
+
+}
+p{
+    color: cornflowerblue;
+
+}
+button{
+    color: white;
+    background-color: dodgerblue;
+    width: 90px;
+    height: 40px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
